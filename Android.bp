@@ -1,0 +1,17 @@
+package {
+    default_applicable_licenses: ["apache-commons-exec_license"],
+}
+
+license {
+    name: "apache-commons-exec_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["LICENSE"],
+}
+
+java_library {
+    name: "apache-commons-exec",
+    srcs: ["src/main/java/**/*.java"],
+    visibility: ["//external/selenium:__subpackages__"],
+    host_supported: true,
+}
