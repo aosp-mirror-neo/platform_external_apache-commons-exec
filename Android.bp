@@ -14,4 +14,10 @@ java_library {
     srcs: ["src/main/java/**/*.java"],
     visibility: ["//external/selenium:__subpackages__"],
     host_supported: true,
+
+    errorprone: {
+        javacflags: [
+            "-Xep:SizeGreaterThanOrEqualsZero:WARN",
+        ],
+    },
 }
